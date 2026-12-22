@@ -1,0 +1,16 @@
+__pycache__/
+*.egg-info/
+.venv/
+.ruff_cache/
+.DS_Store
+*.pt
+*.pth
+*.csv
+*.json
+*.gz
+*.parquet
+!indices/archive-splits.parquet
+!indices/curated-train.parquet
+data/
+runs/
+work/
