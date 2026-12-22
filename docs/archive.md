@@ -1,6 +1,6 @@
 # Working with the original archive
 
-The public-data workflow in the [README](../README.md) uses the two included indices. The commands below document how we recovered them and how to check a trusted local archive. They require original files held separately.
+The [training guide](training.md) uses the two included indices. The commands below document how we recovered them and how to check a trusted local archive. They require original files held separately.
 
 ## Reconstruct the indices
 

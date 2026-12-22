@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 368" width="1280" height="368" role="img" aria-labelledby="title desc">
+<title id="title">Clothing-ADC</title>
+<desc id="desc">Automatic Dataset Construction. A collection of 1,076,738 images across 12 classes. A striped T-shirt, a blue work jacket and an ochre sweater vest illustrate the collection.</desc>
+<defs>
+  <pattern id="stripe" width="10" height="19" patternUnits="userSpaceOnUse">
+    <rect width="10" height="19" fill="#fff9eb"/>
+    <path d="M0 4H10" stroke="#b4533e" stroke-width="8"/>
+  </pattern>
+  <pattern id="rib" width="5" height="8" patternUnits="userSpaceOnUse">
+    <path d="M1 0V8" stroke="#713f10" stroke-opacity=".38" stroke-width="1.5"/>
+  </pattern>
+  <pattern id="argyle" width="72" height="94" patternUnits="userSpaceOnUse">
+    <rect width="72" height="94" fill="#d79c48"/>
+    <path d="M0 47 36 0 72 47 36 94Z" fill="#f9e2aa"/>
+    <path d="M0 0H72L36 47 0 0M0 94H72L36 47Z" fill="#764939" opacity=".91"/>
+    <path d="M0 0 72 94M72 0 0 94" fill="none" stroke="#fff0c9" stroke-dasharray="4 2" stroke-width="2"/>
+  </pattern>
+  <g id="hanger" stroke-linejoin="round" fill="none" stroke-linecap="round">
+    <path d="M-10 2a10 10 0 1 1 15 8q-5 3-5 8v14" stroke="#46505a" stroke-width="3"/>
+    <path d="M-84 69Q-72 59-7 33Q0 29 7 33Q72 59 84 69" stroke="#a07251" stroke-width="8"/>
+  </g>
+  <g id="button"><circle r="4.3" fill="#ede3cf" stroke="#233a49" stroke-width="1.5"/><path d="M-1.4 0H1.4" stroke="#3a4853" stroke-width="1.5"/></g>
+  <g id="pocket">
+    <path d="M0 0h50v51l-25 8-25-8z" fill="#42677c" stroke="#234359" stroke-width="2"/>
+    <path d="M4 4h42v44l-21 7-21-7z" stroke="#9bb3ba" stroke-dasharray="3 3" fill="none"/>
+    <path d="M-1 0h52v13l-26 6-26-6Z" stroke="#244658" stroke-width="2" fill="#5e8292"/>
+    <use xlink:href="#button" x="25" y="10"/>
+  </g>
+</defs>
+<rect width="1280" height="368" rx="18" fill="#f4f1e9"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <text x="54" y="99" fill="#8b4734" font-size="20" font-weight="600" letter-spacing="3">AUTOMATIC DATASET CONSTRUCTION</text>
+  <text x="48" y="205" font-family="Georgia, 'Times New Roman', serif" font-size="92" textLength="521" lengthAdjust="spacingAndGlyphs" letter-spacing="-3" fill="#1f3543">Clothing-ADC</text>
+  <path d="M55 264h46" stroke="#b4533e" stroke-width="4"/>
+  <text x="119" y="273" font-size="27" fill="#405260">1,076,738 images<tspan dx="18" fill="#aa7e5a">/</tspan><tspan dx="18">12 classes</tspan></text>
+</g>
+<path d="M622 40h634" stroke="#6d7775" stroke-width="4" stroke-linecap="round"/>
+<path d="M622 37h634" stroke="#c7c4b8" stroke-width="2"/>
+<g transform="translate(772 40) rotate(4)" stroke-linejoin="round">
+  <use xlink:href="#hanger"/>
+  <path d="M-37 39q37 10 74 0l37 32-71 34-65-42Z" fill="#953b2b"/>
+  <path d="M-37 39Q-33 72 0 73Q33 72 37 39L94 64Q111 81 134 135L85 160 71 137 76 256Q22 263 -3 259Q-35 256-77 260L-71 137 -87 160 -136 135Q-111 80-93 64Z" fill="url(#stripe)" stroke="#814738" stroke-width="2"/>
+  <path d="M-37 39Q-33 72 0 73Q33 72 37 39" stroke="#b4533e" stroke-width="12" fill="none"/>
+  <path d="M-94 65Q-63 91-71 138L-86 161 -63 143 -66 228Q-53 104-94 65M93 65Q69 106 71 139L84 159 61 142 69 252 55 153Q56 87 93 65" fill="#623930" opacity=".18"/>
+  <path d="M-132 126l51 25m214-25-51 25M-75 249q39-3 72 0t78-3" stroke="#814738" fill="none" stroke-width="2" stroke-dasharray="4 3"/>
+</g>
+<g transform="translate(1145 40) rotate(5)" stroke-linejoin="round">
+  <use xlink:href="#hanger"/>
+  <path d="M-44 44Q0 57 44 44L0 131Z" fill="#a5672b"/>
+  <path d="M-44 39 0 108 44 39 83 57Q62 132 96 143L87 262Q0 272-87 262L-96 143Q-62 132-83 57Z" fill="url(#argyle)" stroke="#896030" stroke-width="2"/>
+  <path d="M-44 40 0 111 44 40M-78 55Q-58 127-94 148M78 55Q58 127 94 148" stroke="#c38937" fill="none" stroke-width="14"/>
+  <path d="M-43 41 0 111 43 41M-78 55Q-58 127-94 148M78 55Q58 127 94 148" stroke="#f9e4ae" stroke-width="3" fill="none"/>
+  <path d="M-88 244Q0 252 88 244L86 265Q0 275-86 265Z" fill="#c88a37" stroke="#956226" stroke-width="2"/>
+  <path d="M-88 245Q0 253 88 245L86 265Q0 275-86 265Z" fill="url(#rib)"/>
+</g>
+<g transform="translate(953 40) rotate(-3)" stroke-linejoin="round">
+  <use xlink:href="#hanger"/>
+  <path d="M-91 68-42 44H42L91 68Q106 81 114 144L132 252 92 261 75 200 79 278Q0 284-79 278L-75 200-92 261-132 252-114 144Q-106 81-91 68Z" fill="#476f85" stroke="#203d51" stroke-width="2.5"/>
+  <path d="M-91 69Q-72 84-75 158L-79 221-91 260-105 255Q-79 194-91 69M91 69Q72 84 75 158L79 221 91 260 105 255Q79 194 91 69" fill="#24445d" opacity=".65"/>
+  <path d="M-130 239l42 9m218-9-42 9M-78 266q78 5 156 0M-77 101H77M-8 89v190M8 89v190" stroke="#a9bac0" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+  <path d="M-45 46-34 33H34L45 46 0 93Z" fill="#203f55" stroke="#203d51" stroke-width="2"/>
+  <path d="M-34 34Q0 45 34 34V50Q0 60-34 50Z" fill="#36596d"/>
+  <path d="M-34 33-47 45-54 92-16 77 0 92ZM34 33 47 45 54 92 16 77 0 92Z" fill="#668998" stroke="#203d51" stroke-width="2.5"/>
+  <path d="M-44 49-50 86-16 73M44 49 50 86 16 73" stroke="#b5c6cb" stroke-dasharray="3 2" fill="none"/>
+  <use xlink:href="#pocket" x="-65" y="115"/><use xlink:href="#pocket" x="15" y="115"/>
+  <use xlink:href="#button" y="98"/><use xlink:href="#button" y="136"/><use xlink:href="#button" y="174"/><use xlink:href="#button" y="212"/><use xlink:href="#button" y="250"/>
+  <path d="M-61 203l-9 40M61 203l9 40" fill="none" stroke="#284b61" stroke-width="5"/>
+</g>
+</svg>

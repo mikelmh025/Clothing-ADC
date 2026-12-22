@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 336" width="1120" height="336" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="25" fill="#213849" role="img" aria-labelledby="title desc">
+<title id="title">Share of training images retained per class</title>
+<desc id="desc">Each track represents all v3 training examples of one class. The thin vertical mark shows the overall retention rate.</desc>
+<rect width="1120" height="336" rx="14" fill="#f7f7f4"/>
+<path d="M560 26V310" stroke="#d3d7d5"/>
+<g transform="translate(28 50)">
+  <title>Vest · 54,366 of 85,922</title>
+  <text>Vest</text>
+  <rect x="163" y="-16" width="246" height="14" rx="3" fill="#e0e4e3"/>
+  <rect x="163" y="-16" width="155.65" height="14" rx="3" fill="#386579"/>
+  <path d="M297.94 -23v28" stroke="#22394a" stroke-width="2"/>
+  <text x="504" text-anchor="end" font-weight="500">63.3%</text>
+</g>
+<g transform="translate(28 97)">
+  <title>Underwear · 52,637 of 86,149</title>
+  <text>Underwear</text>
+  <rect x="163" y="-16" width="246" height="14" rx="3" fill="#e0e4e3"/>
+  <rect x="163" y="-16" width="150.31" height="14" rx="3" fill="#386579"/>
+  <path d="M297.94 -23v28" stroke="#22394a" stroke-width="2"/>
+  <text x="504" text-anchor="end" font-weight="500">61.1%</text>
+</g>
+<g transform="translate(28 144)">
+  <title>Suit · 50,583 of 85,516</title>
+  <text>Suit</text>
+  <rect x="163" y="-16" width="246" height="14" rx="3" fill="#e0e4e3"/>
+  <rect x="163" y="-16" width="145.51" height="14" rx="3" fill="#386579"/>
+  <path d="M297.94 -23v28" stroke="#22394a" stroke-width="2"/>
+  <text x="504" text-anchor="end" font-weight="500">59.2%</text>
+</g>
+<g transform="translate(28 191)">
+  <title>Windbreaker · 50,506 of 85,680</title>
+  <text>Windbreaker</text>
+  <rect x="163" y="-16" width="246" height="14" rx="3" fill="#e0e4e3"/>
+  <rect x="163" y="-16" width="145.01" height="14" rx="3" fill="#386579"/>
+  <path d="M297.94 -23v28" stroke="#22394a" stroke-width="2"/>
+  <text x="504" text-anchor="end" font-weight="500">58.9%</text>
+</g>
+<g transform="translate(28 238)">
+  <title>Shawl · 49,657 of 85,250</title>
+  <text>Shawl</text>
+  <rect x="163" y="-16" width="246" height="14" rx="3" fill="#e0e4e3"/>
+  <rect x="163" y="-16" width="143.29" height="14" rx="3" fill="#386579"/>
+  <path d="M297.94 -23v28" stroke="#22394a" stroke-width="2"/>
+  <text x="504" text-anchor="end" font-weight="500">58.2%</text>
+</g>
+<g transform="translate(28 285)">
+  <title>Jacket · 48,187 of 84,639</title>
+  <text>Jacket</text>
+  <rect x="163" y="-16" width="246" height="14" rx="3" fill="#e0e4e3"/>
+  <rect x="163" y="-16" width="140.05" height="14" rx="3" fill="#386579"/>
+  <path d="M297.94 -23v28" stroke="#22394a" stroke-width="2"/>
+  <text x="504" text-anchor="end" font-weight="500">56.9%</text>
+</g>
+<g transform="translate(590 50)">
+  <title>Sweater · 46,653 of 85,353</title>
+  <text>Sweater</text>
+  <rect x="163" y="-16" width="246" height="14" rx="3" fill="#e0e4e3"/>
+  <rect x="163" y="-16" width="134.46" height="14" rx="3" fill="#b15d41"/>
+  <path d="M297.94 -23v28" stroke="#22394a" stroke-width="2"/>
+  <text x="504" text-anchor="end" font-weight="500">54.7%</text>
+</g>
+<g transform="translate(590 97)">
+  <title>Hoodie · 45,340 of 85,711</title>
+  <text>Hoodie</text>
+  <rect x="163" y="-16" width="246" height="14" rx="3" fill="#e0e4e3"/>
+  <rect x="163" y="-16" width="130.13" height="14" rx="3" fill="#b15d41"/>
+  <path d="M297.94 -23v28" stroke="#22394a" stroke-width="2"/>
+  <text x="504" text-anchor="end" font-weight="500">52.9%</text>
+</g>
+<g transform="translate(590 144)">
+  <title>Dress · 43,529 of 84,985</title>
+  <text>Dress</text>
+  <rect x="163" y="-16" width="246" height="14" rx="3" fill="#e0e4e3"/>
+  <rect x="163" y="-16" width="126.00" height="14" rx="3" fill="#b15d41"/>
+  <path d="M297.94 -23v28" stroke="#22394a" stroke-width="2"/>
+  <text x="504" text-anchor="end" font-weight="500">51.2%</text>
+</g>
+<g transform="translate(590 191)">
+  <title>Shirt · 41,272 of 85,181</title>
+  <text>Shirt</text>
+  <rect x="163" y="-16" width="246" height="14" rx="3" fill="#e0e4e3"/>
+  <rect x="163" y="-16" width="119.19" height="14" rx="3" fill="#b15d41"/>
+  <path d="M297.94 -23v28" stroke="#22394a" stroke-width="2"/>
+  <text x="504" text-anchor="end" font-weight="500">48.5%</text>
+</g>
+<g transform="translate(590 238)">
+  <title>Knitwear · 40,236 of 85,172</title>
+  <text>Knitwear</text>
+  <rect x="163" y="-16" width="246" height="14" rx="3" fill="#e0e4e3"/>
+  <rect x="163" y="-16" width="116.21" height="14" rx="3" fill="#b15d41"/>
+  <path d="M297.94 -23v28" stroke="#22394a" stroke-width="2"/>
+  <text x="504" text-anchor="end" font-weight="500">47.2%</text>
+</g>
+<g transform="translate(590 285)">
+  <title>T-shirt · 39,297 of 85,486</title>
+  <text>T-shirt</text>
+  <rect x="163" y="-16" width="246" height="14" rx="3" fill="#e0e4e3"/>
+  <rect x="163" y="-16" width="113.08" height="14" rx="3" fill="#b15d41"/>
+  <path d="M297.94 -23v28" stroke="#22394a" stroke-width="2"/>
+  <text x="504" text-anchor="end" font-weight="500">46.0%</text>
+</g>
+</svg>
